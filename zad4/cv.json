@@ -1,0 +1,29 @@
+{
+  "imieNazwisko": "Szymon Jemielita",
+  "tytul": "Student Informatyki | Junior Web Developer",
+  "email": "szymon.jemielita@gmail.com",
+  "oMnie": "Jestem studentem informatyki. Tworzę strony internetowe w HTML, CSS i JavaScript. Wszystkie dane na tej stronie zostały pobrane dynamicznie z pliku JSON.",
+  "doswiadczenie": [
+    {
+      "stanowisko": "Praktykant IT – Tech-Komp",
+      "okres": "Lipiec 2024",
+      "opis": "Składanie komputerów, instalacja oprogramowania i aktualizacja strony WWW."
+    },
+    {
+      "stanowisko": "Projekty studenckie",
+      "okres": "2025 – obecnie",
+      "opis": "Tworzenie aplikacji webowych na przedmiot Podstawy programowania stron internetowych."
+    }
+  ],
+  "wyksztalcenie": [
+    "Uniwersytet Vistula – Informatyka (2025 – obecnie)",
+    "Technikum Informatyczne (2021 – 2025)"
+  ],
+  "umiejetnosci": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (Fetch API, DOM)",
+    "JSON",
+    "Git i GitHub Pages"
+  ]
+}
